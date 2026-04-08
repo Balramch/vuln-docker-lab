@@ -1,0 +1,6 @@
+insert
+run
+read
+write
+help
+

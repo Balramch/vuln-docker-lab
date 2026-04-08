@@ -1,0 +1,21 @@
+version: "3.9"
+
+services:
+  web:
+    build: .
+    ports:
+      - "8000:5000"
+
+    # 🚨 CRITICAL MISCONFIG
+    volumes:
+      - /:/host
+
+    # 🚨 DOCKER SOCKET EXPOSURE
+      - /var/run/docker.sock:/var/run/docker.sock
+
+    # 🚨 HARDCODED SECRET
+    environment:
+      - AWS_SECRET=SUPERSECRETKEY
+
+    # 🚨 PRIVILEGED MODE
+    privileged: true
