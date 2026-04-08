@@ -39,7 +39,7 @@ vuln-docker-lab/
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/vuln-docker-lab.git
+git clone https://github.com/Balramch/vuln-docker-lab.git
 cd vuln-docker-lab
 ```
 
